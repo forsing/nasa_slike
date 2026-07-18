@@ -8,7 +8,7 @@ import httpx
 
 def get_apod_data(api_key: str, day: date | None = None) -> dict:
     """
-    Get the APOD(Astronomical Picture of the day) data
+    Get the APOD (Astronomical Picture of the day) data
     Get your API Key from: https://api.nasa.gov/
     day=None → današnji (najnoviji).
     """
@@ -87,7 +87,7 @@ def get_archive_data(query: str, year_start: int | None = None) -> dict:
 
 
 if __name__ == "__main__":
-    API_KEY = "feofczgkfmmNsIV5faUEyev49YRxHXTndQYfYet1"
+    API_KEY = "xyzxyzxyz ... "
     out_dir = Path(__file__).resolve().parent / "nasa_apod_latest"
 
     print("=== najnoviji APOD-ovi (7 dana) ===")
@@ -112,7 +112,7 @@ saved 2026-07-15_red_sprite_700.jpg | Gigantic Jet Over the Tatacoa Desert
 saved 2026-07-14_Torifune_JAXA_960.jpg | Double Lobed Asteroid Torifune
 skip 2026-07-13: media_type=video
 saved 2026-07-12_NGC474_CfhtCoelum_960.jpg | Galaxy NGC 474: Shells and Star Streams
-sačuvano: 6 → /Users/4c/Desktop/GHQ/qiskit7/nasa_apod_latest
+sačuvano: 6 → /nasa_apod_latest
 
 === NASA archive (novije) ===
 2026-04-03T00:00:00Z | A Sliver of Earth
